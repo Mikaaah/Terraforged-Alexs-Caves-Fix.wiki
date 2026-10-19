@@ -14,7 +14,7 @@ Settings are in `config/tfacfix-common.toml`. Biome placement, chamber placement
 
 ## When changes take effect
 
-Restart the game or server after changing world-generation settings, then inspect newly generated chunks.
+Restart the game or server after adjusting world-generation or flow settings. For current grids, allow Streams Reflowing to prepare newly visited areas before judging observed behavior.
 
 ## Suggested checks
 
@@ -23,4 +23,4 @@ Restart the game or server after changing world-generation settings, then inspec
 3. Test `/locateacbiome primordial_caves` or `/locateacbiome magnetic_caves` in newly generated regions.
 4. Use screenshots and exact coordinates when reporting a cave placement issue.
 
-[← Wiki Home](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Home)
+[← Wiki Home](Home)
