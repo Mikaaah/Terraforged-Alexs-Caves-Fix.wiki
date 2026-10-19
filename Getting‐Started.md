@@ -22,8 +22,8 @@ Generation changes apply to new chunks. Existing chunks are not regenerated.
 
 ## Next steps
 
-- [Features & Behavior](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Features-and-Behavior) — what the adapter does.
-- [Configuration & Commands](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Configuration-and-Commands) — settings and diagnostics.
-- [Compatibility & Limitations](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Compatibility-and-Limitations) — what this add-on does not fix.
+- [Features & Behavior](Features-and-Behavior) — what the adapter does.
+- [Configuration & Commands](Configuration-and-Commands) — settings and diagnostics.
+- [Compatibility & Limitations](Compatibility-and-Limitations) — what this add-on does not fix.
 
-[← Wiki Home](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Home)
+[← Wiki Home](Home)
