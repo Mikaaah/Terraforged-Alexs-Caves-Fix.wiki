@@ -10,4 +10,4 @@
 
 ---
 
-[← Wiki Home](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Home) · [Canonical changelog](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/blob/main/CHANGELOG.md)
+[← Wiki Home](Home) · [Canonical changelog](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/blob/main/CHANGELOG.md)
