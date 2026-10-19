@@ -1,10 +1,9 @@
-**UltraTerraForged × Alex's Caves**
+**UltraTerraForged × Alex’s Caves**
 
 - [Home](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Home)
-- [Getting Started](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Getting-Started)
-- [Features & Behavior](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Features-and-Behavior)
-- [Configuration & Commands](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Configuration-and-Commands)
-- [Compatibility & Limitations](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Compatibility-and-Limitations)
+- [Getting started](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Getting-Started)
+- [Features and behavior](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Features-and-Behavior)
+- [Configuration and commands](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Configuration-and-Commands)
+- [Compatibility](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Compatibility-and-Limitations)
 - [Troubleshooting](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Troubleshooting)
-- [Development](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Development)
 - [Changelog](https://github.com/Mikaaah/Terraforged-Alexs-Caves-Fix/wiki/Changelog)
